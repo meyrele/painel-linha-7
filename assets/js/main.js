@@ -197,3 +197,37 @@ if (anchorBar) {
   window.addEventListener('resize', marcar);
   marcar();
 }
+
+/* ── Notas de referência (Metodologia, página O projeto) ─────────────
+   Cada citação é um <button aria-controls> que abre a referência completa
+   num painel logo abaixo do parágrafo. Clique, toque, Enter ou Espaço
+   alternam; Esc fecha a nota em foco (ou a última aberta) e devolve o foco
+   à citação. Sem JS, os painéis ficam visíveis. */
+const notaBtns = [...document.querySelectorAll('.nota-ref-btn')];
+if (notaBtns.length) {
+  const painel = btn => document.getElementById(btn.getAttribute('aria-controls'));
+  const definir = (btn, aberto) => {
+    btn.setAttribute('aria-expanded', String(aberto));
+    painel(btn).hidden = !aberto;
+  };
+  let ultima = null;
+  notaBtns.forEach(btn => {
+    definir(btn, false);
+    btn.addEventListener('click', () => {
+      const abrir = btn.getAttribute('aria-expanded') !== 'true';
+      definir(btn, abrir);
+      ultima = abrir ? btn : null;
+    });
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const foco = document.activeElement;
+    const alvo = notaBtns.find(b => b.getAttribute('aria-expanded') === 'true' &&
+        (b === foco || painel(b).contains(foco))) ||
+      (ultima && ultima.getAttribute('aria-expanded') === 'true' ? ultima : null);
+    if (!alvo) return;
+    definir(alvo, false);
+    alvo.focus();
+    ultima = null;
+  });
+}
