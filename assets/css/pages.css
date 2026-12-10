@@ -389,6 +389,26 @@ html:has(.anchor-bar) { scroll-padding-top: calc(var(--nav-h) + 72px); }
 .prose .bloco-acoes a.btn-outline { color: var(--carvao); }
 .prose .bloco-acoes a.btn-outline:hover { color: var(--branco); }
 
+/* botão logo abaixo do parágrafo introdutório (bloco O Mapa) */
+.bloco-acoes--intro { margin: 0 0 32px; }
+
+/* linha final da Metodologia: "Referências disponíveis na Biblioteca Básica" */
+.prose .bloco-referencias { margin-top: 28px; }
+
+/* Estudos Temáticos: os três eixos, cada um com o link "Ler estudo completo" */
+.prose .eixos > li + li { margin-top: 16px; }
+.prose .eixos .link-estudo {
+  margin-top: 6px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  color: var(--carvao);
+}
+.prose .eixos .link-estudo:hover { color: var(--texto-ocre); }
+@media (hover: hover) and (pointer: fine) {
+  .eixos .link-estudo:hover .row-arr { transform: translateX(6px); }
+}
+.eixos .link-estudo:focus-visible .row-arr { transform: translateX(6px); }
+
 /* foto de iniciativa (Quem somos): entra em outra rodada */
 .foto-sobre { display: none; }
 
