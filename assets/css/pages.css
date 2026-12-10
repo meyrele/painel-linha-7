@@ -389,6 +389,26 @@ html:has(.anchor-bar) { scroll-padding-top: calc(var(--nav-h) + 72px); }
 .prose .bloco-acoes a.btn-outline { color: var(--carvao); }
 .prose .bloco-acoes a.btn-outline:hover { color: var(--branco); }
 
+/* botão logo abaixo do parágrafo introdutório (bloco O Mapa) */
+.bloco-acoes--intro { margin: 0 0 32px; }
+
+/* linha final da Metodologia: "Referências disponíveis na Biblioteca Básica" */
+.prose .bloco-referencias { margin-top: 28px; }
+
+/* Estudos Temáticos: os três eixos, cada um com o link "Ler estudo completo" */
+.prose .eixos > li + li { margin-top: 16px; }
+.prose .eixos .link-estudo {
+  margin-top: 6px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  color: var(--carvao);
+}
+.prose .eixos .link-estudo:hover { color: var(--texto-ocre); }
+@media (hover: hover) and (pointer: fine) {
+  .eixos .link-estudo:hover .row-arr { transform: translateX(6px); }
+}
+.eixos .link-estudo:focus-visible .row-arr { transform: translateX(6px); }
+
 /* foto de iniciativa (Quem somos): entra em outra rodada */
 .foto-sobre { display: none; }
 
@@ -498,3 +518,179 @@ html:has(.anchor-bar) { scroll-padding-top: calc(var(--nav-h) + 72px); }
   .estrategia summary::after { transition: none; }
   .estrategia[open] .estrategia-corpo { animation: none; }
 }
+
+/* ══════════════════════════════════════════════════════════════════
+   LEGIBILIDADE (rodada de 10/12, parte 2) — O projeto, Glossário,
+   Biblioteca e Agenda de futuros (<main class="texto-leitura">).
+   Texto corrido na cor da home (--texto-corrido: 11,6:1 no branco,
+   10,2:1 na areia) e 2px maior. Coluna de 660px: 60 a 80 caracteres
+   por linha a 17px (a 15px, 800px davam ~98).
+══════════════════════════════════════════════════════════════════ */
+.texto-leitura .page-body-inner,
+.texto-leitura .page-lead { max-width: 660px; }
+
+.texto-leitura .page-lead { font-size: 18px; color: var(--texto-corrido); }
+
+.texto-leitura .prose p,
+.texto-leitura .prose li {
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--texto-corrido);
+}
+
+/* parágrafo introdutório em destaque (Quem somos, Metodologia, O Mapa,
+   Linha do Tempo, Estudos Temáticos; primeiro parágrafo do Glossário e da
+   Agenda de futuros): corpo maior e cor do texto principal, sem caixa nem
+   fundo nem negrito */
+.texto-leitura .bloco-intro,
+.texto-leitura .prose .bloco-intro {
+  font-size: 20px !important;
+  line-height: 1.6 !important;
+  font-weight: 300;
+  color: var(--carvao) !important;
+  margin-bottom: 28px;
+}
+
+.texto-leitura .people .role { font-size: 14px; color: var(--texto-corrido); }
+.texto-leitura .prose .perguntas li { font-size: 16px; color: var(--texto-corrido); }
+.texto-leitura .prose .nota-conceito p { font-size: 16px; color: var(--texto-corrido); }
+
+/* ══════════════════════════════════════════════════════════════════
+   NOTAS DE REFERÊNCIA (Metodologia, rodada de 10/12, parte 3)
+   A citação é um <button> que abre a referência completa num painel logo
+   abaixo do parágrafo, sem cobrir o texto. Abre e fecha por clique, toque,
+   Enter/Espaço; Esc fecha (main.js). Sem JS, os painéis ficam visíveis.
+══════════════════════════════════════════════════════════════════ */
+.nota-ref-btn {
+  font: inherit;
+  color: var(--texto-azul);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  border-radius: 2px;
+  transition: color .2s ease-out, background-color .2s ease-out;
+}
+
+.nota-ref-btn:hover { color: var(--texto-ocre); }
+.nota-ref-btn[aria-expanded="true"] { text-decoration-style: solid; }
+
+/* "artigo de 2023": o link fica no texto; a nota abre por esta pequena marca */
+.nota-ref-btn--marca {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 0 7px;
+  vertical-align: 1px;
+  font-family: var(--f-ui);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  line-height: 1;
+  text-decoration: none;
+  background: var(--branco);
+  border: 1px solid var(--areia-borda);
+  border-radius: var(--radius);
+}
+
+.nota-ref-btn--marca[aria-expanded="true"] { border-color: var(--texto-azul); }
+
+.nota-ref {
+  background: var(--branco);
+  border: 1px solid var(--areia-borda);
+  border-radius: var(--radius);
+  padding: 16px 20px 18px;
+  margin: 16px 0 20px;
+}
+
+.nota-ref:not([hidden]) + .nota-ref:not([hidden]) { margin-top: -8px; }
+.nota-ref:not([hidden]) { animation: abrir .2s ease-out; }
+
+.prose .nota-ref p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--texto-corrido);
+  overflow-wrap: anywhere;   /* endereços longos não empurram a página no celular */
+}
+
+.prose .nota-ref p + p { margin-top: 10px; }
+
+.prose .nota-ref .nota-ref-rotulo {
+  font-family: var(--f-ui);
+  font-size: var(--fs-eyebrow);
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--cinza);
+  margin-bottom: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nota-ref:not([hidden]) { animation: none; }
+  .nota-ref-btn { transition: none; }
+}
+
+/* parênteses e pontuação não se separam da citação (o botão não quebra por dentro) */
+.cita { white-space: nowrap; }
+.prose .nota-ref + p { margin-top: 16px; }
+
+/* ══════════════════════════════════════════════════════════════════
+   PARCEIROS (Quem somos, rodada de 10/12, parte 4)
+   Grade de logos sobre fundo branco. Cada logo tem largura própria
+   (inline) calculada para equilibrar a altura visual: quadrados a 64px,
+   largos mais baixos; nunca distorce (height: auto) nem recorta.
+   O nome abaixo é só visual (aria-hidden): o leitor de tela lê o alt.
+══════════════════════════════════════════════════════════════════ */
+.parceiros {
+  list-style: none;
+  margin: 16px 0 0 !important;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.prose .parceiros > li { margin: 0; }
+
+.parceiro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  background: var(--branco);
+  border: 1px solid var(--areia-borda);
+  border-radius: var(--radius);
+  padding: 20px 14px 16px;
+  text-align: center;
+}
+
+.parceiro-logo {
+  height: 64px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parceiro-logo img { max-width: 100%; height: auto; }
+
+.parceiro-nome {
+  font-family: var(--f-body);
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--texto-corrido);
+  text-wrap: balance;
+}
+
+@media (max-width: 720px) {
+  .parceiros { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .parceiro { padding: 16px 10px 14px; }
+}
+
+/* Glossário, Biblioteca, Agenda: abertura no cabeçalho (introdução em
+   destaque + texto corrido) e complemento regular no título do curso */
+.texto-leitura .page-lead + .page-lead { margin-top: 0; }
+.prose h3 .titulo-complemento { font-weight: 400; }
+.texto-leitura .prose h2 + h3 { margin-top: 0; }

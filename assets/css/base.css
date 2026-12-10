@@ -91,16 +91,26 @@ a { color: inherit; }
   flex-shrink: 0;
 }
 
-/* nome do painel: até duas linhas equilibradas, centralizado na altura do logo */
+/* nome do painel: a mesma divisão do título do hero, com quebra fixa —
+   "Universidades em rede" (600) / "pela Economia Solidária Feminista Ecológica" (400),
+   12px nas duas linhas, centralizado na altura do logo. O leitor de tela lê a frase
+   inteira no .sr-only; as linhas visuais são aria-hidden. Com o menu horizontal, a
+   linha 2 não quebra; no celular, quebra só entre "Solidária" e "Feminista". */
 .nav-project {
   font-family: var(--f-ui);
   font-size: 12px;
-  font-weight: 600;
   line-height: 1.25;
   color: var(--carvao);
-  max-width: 300px;
-  text-wrap: balance;
+  /* falta de espaço: primeiro a linha 2 quebra (só no celular), depois o logo encolhe */
+  flex-shrink: 1000;
 }
+
+.nav-project-linhas,
+.nav-project-n1,
+.nav-project-n2 { display: block; }
+.nav-project-n1 { font-weight: 600; white-space: nowrap; }
+.nav-project-n2 { font-weight: 400; white-space: nowrap; }
+.nav-project-n2 > span { white-space: nowrap; }
 
 .nav-links {
   display: flex;
@@ -547,7 +557,9 @@ a.row:focus-visible .row-title { color: var(--row-cor, var(--texto-ocre)); }
   .nav-links a, .nav-sub-toggle { letter-spacing: .05em; }
 }
 
-@media (max-width: 1200px) {
+/* navbar compacta: com o nome em duas linhas fixas, abaixo de 1232px o logo de 40px
+   e os espaços maiores não cabem ao lado dos sete itens (antes o corte era 1200px) */
+@media (max-width: 1231px) {
   .site-nav { padding: 0 24px; gap: 16px; }
   .nav-logo img { height: 36px; }
   .nav-links { gap: 15px; }
@@ -560,8 +572,9 @@ a.row:focus-visible .row-title { color: var(--row-cor, var(--texto-ocre)); }
   .row { grid-template-columns: 100px minmax(0, 1fr) minmax(0, 1.4fr) 110px; gap: 24px; }
 }
 
-/* menu hambúrguer: abaixo de 1100px os sete itens não cabem numa linha */
-@media (max-width: 1100px) {
+/* menu hambúrguer: até 1176px o nome em duas linhas (sem quebrar a linha 2) e os sete
+   itens não cabem lado a lado sem encolher o logo (medido em 10/12/2026: cabem a partir de 1177px) */
+@media (max-width: 1176px) {
   .site-nav { padding: 0 24px; gap: 16px; }
   .nav-toggle { display: inline-flex; }
 
@@ -618,7 +631,10 @@ a.row:focus-visible .row-title { color: var(--row-cor, var(--texto-ocre)); }
   .nav-left { gap: 12px; }
   .nav-logo img { height: 32px; }
   .nav-left { flex-shrink: 1; }
-  .nav-project { font-size: 11.5px; max-width: 170px; min-width: 0; text-wrap: balance; }  /* três linhas: duas não cabem ao lado do logo */
+  /* três linhas ("Universidades em rede / pela Economia Solidária / Feminista Ecológica"):
+     duas não cabem ao lado do logo */
+  .nav-project { font-size: 11.5px; }
+  .nav-project-n2 { white-space: normal; }
   .nav-links a, .nav-sub-toggle { padding: 14px 16px; }
   .nav-submenu a { padding-left: 40px; }
 
