@@ -121,11 +121,12 @@
 .cor-movimentos { color: var(--cor-movimentos); }
 .cor-sep        { color: var(--cinza); }
 
-/* três indicadores em colunas iguais, com espaço para a legenda longa */
+/* três indicadores; colunas proporcionais ao texto de cada um (em 1440px:
+   legendas em até duas linhas e o complemento do segundo também em duas) */
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 48px;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 40px;
   max-width: 720px;
   margin-top: 44px;
 }
@@ -379,7 +380,7 @@
   margin-bottom: 20px;
 }
 
-/* espaço para a vídeo-animação (16:9); depois recebe um <iframe> do YouTube */
+/* espaço para a videoanimação (16:9); depois recebe um <iframe> do YouTube */
 .video-slot {
   position: relative;
   aspect-ratio: 16 / 9;
@@ -431,6 +432,16 @@
   color: var(--tema);
   text-decoration: none;
   width: fit-content;
+}
+
+/* colunas lado a lado: rótulo, título, vídeo, texto e botão alinhados linha a
+   linha entre os três estudos (subgrid); sem suporte, fica a coluna flexível */
+@media (min-width: 721px) {
+  @supports (grid-template-rows: subgrid) {
+    .estudos-grid { grid-template-rows: repeat(5, auto); row-gap: 0; }
+    .estudo { display: grid; grid-row: span 5; grid-template-rows: subgrid; }
+    .estudo-link { margin-top: 0; align-self: end; }
+  }
 }
 
 @media (hover: hover) and (pointer: fine) {

@@ -11,9 +11,10 @@
 ## Conteúdo pendente
 
 - [ ] Estudos temáticos: textos completos e vídeo-animações dos três estudos (`pages/estudos-tematicos.html`, seções `#cuidado`, `#soberania-alimentar`, `#moradia`). Os textos existem no documento-guia como links internos do Google Docs, que não podem ir para o site público; publicar o texto na própria página ou em PDF público.
-- [ ] Glossário: verbetes (`pages/glossario.html`).
-- [ ] Agenda de futuros: texto com as proposições "Por uma extensão transformadora" (`pages/agenda-de-futuros.html`; documento-guia 2.7 ainda marca "incluir proposições").
-- [ ] Biblioteca: lista de referências bibliográficas e audiovisuais (hoje só um aviso) e link público do e-book Comunicação Popular e Ciência (2024) — o link do documento-guia é interno.
+- [ ] Glossário: verbetes (`pages/glossario.html`; aviso de conteúdo em preparação mantido em 10/12).
+- [ ] Agenda de futuros: proposições (versão revisada) em `pages/agenda-de-futuros.html`; aviso de conteúdo em preparação mantido em 10/12.
+- [ ] Biblioteca: lista de referências bibliográficas e audiovisuais (hoje só um aviso).
+- [ ] Biblioteca: botão "Baixe aqui" do e-book Comunicação Popular e Ciência — entra só quando houver link público (o do documento-guia é interno). Não criar botão sem destino.
 - [ ] Biblioteca: capa de divulgação do curso UAES (documento-guia 1.3.6.2.3.1 pede imagem da capa e, talvez, uma imagem por aula).
 - [ ] Foto de iniciativa para o bloco Quem somos (pedir às seis iniciativas entrevistadas; horizontal, luz natural, com crédito e autorização). O `<figure class="foto-sobre">` está em `pages/o-projeto.html#quem-somos`, oculto por CSS.
 
@@ -21,10 +22,11 @@
 
 - [x] Ícones de redes sociais no rodapé: feitos em 10/12 com Instagram, Facebook, X e YouTube (a lista antiga previa LinkedIn no lugar do X).
 - [ ] Rodapé: "Exclua sua iniciativa" e "Contato" aguardam decisão da equipe (destino e formulário).
-- [ ] Links do artigo SciELO ("onda pró-ciência") e do "artigo de 2023" citados na Apresentação e na Metodologia.
+- [x] Links do "artigo de 2023" (Metodologia) e de "pesquisas" (Apresentação): aplicados em 10/12 (b). O trecho da "onda pró-ciência" saiu da Apresentação no texto novo.
 - [ ] Ícones dos quatro tipos de iniciativa (incubadoras, núcleos, projetos contínuos, coletivos) no bloco O Mapa.
-- [ ] Logos dos parceiros (UAES, Instituto Paul Singer) em Quem somos.
-- [ ] Vídeo-animações dos três estudos: trocar o texto de cada `.video-slot` na home por um `<iframe>` do YouTube.
+- [x] Logos dos parceiros em Quem somos: os 12 publicados em 10/12 (b), todos com resolução suficiente.
+- [ ] Logos a rever com a equipe (publicados, mas com ressalvas): MST (arquivo com fundo vermelho retangular; o emblema fica pequeno), MST Leste 1 (o texto da base está cortado no próprio arquivo), PROCOAS/AUGM (é o logo geral da AUGM, não o do comitê), UAES (traço claro, pouco contraste). Pedir arquivos vetoriais ou em melhor recorte.
+- [ ] Videoanimações dos três estudos: trocar o texto de cada `.video-slot` na home ("Videoanimação em breve") por um `<iframe>` do YouTube.
 - [x] Título e botões da seção Estudos temáticos na home: aplicados em 10/12.
 - [x] Textos de chamada das seções Mapa, Linha do tempo e Estudos: aplicados em 10/12.
 - [ ] Destino de Glossário, Biblioteca e Agenda de futuros: o docx os coloca como botões da página "O projeto"; nesta rodada seguem como páginas próprias.
@@ -32,16 +34,15 @@
 
 ## Pendências da lista Quem somos (omitidas até completar)
 
-- [ ] Equipe técnica e de dados: Marina Mendes da Costa foi publicada sem descrição (no documento-guia está "Marina Mendes da Costa -"); completar.
-- [ ] Equipe de comunicação: Mariana (sobrenome e descrição pendentes, "XXX").
-- [ ] Revisão textual: Emilene (nome incompleto, "Emilene…"); o bloco "Revisão textual" inteiro ficou fora da página.
-- [ ] Parceiros: redes parceiras ("Redes…").
+- [x] Lista refeita em 10/12 (b) a partir de `content/textos-rodada-2.md`: Marina com descrição; Emilene e Juliana na Equipe técnica e de dados; Tamires na Equipe de comunicação; "Mariana" não consta no arquivo; os 12 parceiros com logo.
 
 ## Pendências do bloco Metodologia
 
-- [ ] Omitidas as anotações internas do fim do item 2.11: "Referências", "Citar conteúdo do 'Delineamento da pesquisa' e 'Mapa Mental' — incluir quadros?" e "Danilo".
-- [ ] Lista de referências citadas no texto (Holliday, 2006; Falkembach, 2007; CFES, 2012; Centro SoU_Ciência, 2021) ainda não existe.
-- [ ] "Como apresentado em artigo de 2023": falta a referência/link do artigo (trecho marcado no documento-guia).
+- [x] Texto da Metodologia substituído em 10/12 (b); as anotações internas antigas não existem mais.
+- [x] Referências citadas no texto: viraram notas que abrem ao clicar (cinco referências), em 10/12 (b).
+- [x] "artigo de 2023": link e referência completa aplicados em 10/12 (b).
+- [ ] Caixa "O que chamamos de Universidade": não tem texto equivalente no arquivo da rodada 2; mantida como estava. Confirmar com a equipe se fica.
+- [ ] Título "Estratégias de pesquisa" (H3 antes do acordeão) não está no arquivo da rodada 2; mantido como estrutura da página. Confirmar.
 
 ## Mapa e linha do tempo (repositórios próprios)
 
@@ -53,10 +54,11 @@
 
 ## Design (decisões mantidas por ora)
 
-- [ ] Nome do painel na navbar ocupa três linhas no celular (390px; barra de 64px, nome a 11,5px ao lado do logo de 32px): decisão de design mantida por ora; para duas linhas seria preciso reduzir o logo.
+- [x] Nome do painel na navbar (10/12, b): duas linhas com a divisão do título do hero ("Universidades em rede" / "pela Economia Solidária Feminista Ecológica"); no celular, três linhas com quebra fixa. Hambúrguer passou de 1100 para 1176px.
 - [ ] Hero: ilustração de cena coletiva em produção; pode substituir a aquarela atual (`assets/img/aquarela-hero.webp`). Ao trocar, medir de novo o contraste do texto de apresentação (≥ 7:1).
-- [ ] Hierarquia do hero: o subtítulo "Mapa, memória e movimentos" (Playfair itálico, até 40px) ficou maior que o nível 2 do título (até ~31px), porque a rodada de 10/12 pediu o subtítulo "como está". Avaliar com a equipe se o subtítulo deve diminuir.
-- [ ] Hero em 1280×720: os links "Quem somos" e "Metodologia" ficam abaixo da dobra (terminam em 735 e 788px). Em 1366×768 e 1440×900 tudo cabe.
+- [x] Hierarquia do hero: o subtítulo "Mapa, memória e movimentos" (até 40px) maior que o nível 2 do título (até ~31px). Decidido e encerrado em 10/12: mantida como está.
+- [x] Hero em 1280×720: os links "Quem somos" e "Metodologia" abaixo da dobra. Decidido e encerrado em 10/12: aceito.
+- [ ] Hero em 1366 e 1280px: o complemento do segundo indicador e a legenda do terceiro ainda ocupam três linhas (em 1440px, desde 10/12, ficam em duas).
 
 ## Documento-guia
 

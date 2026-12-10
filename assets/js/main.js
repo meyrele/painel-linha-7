@@ -7,7 +7,7 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
    inquebrável, e as duas últimas palavras descem juntas. Opera só no
    último nó de texto que tem espaço, sem achatar os <span> de cor. */
 if (!(window.CSS && CSS.supports('text-wrap', 'balance'))) {
-  document.querySelectorAll('h1, h2, h3, .hero-subtitle, .page-subtitle, .row-title, .lesson-title, .estrategia summary, .nav-project').forEach(el => {
+  document.querySelectorAll('h1, h2, h3, .hero-subtitle, .page-subtitle, .row-title, .lesson-title, .estrategia summary').forEach(el => {
     if (el.textContent.trim().split(/\s+/).length <= 3) return;
     const nos = [];
     const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
@@ -50,7 +50,7 @@ const sub = document.querySelector('.nav-sub');
 if (sub) {
   const link = sub.querySelector('.nav-sub-toggle');
   const itens = [...sub.querySelectorAll('.nav-submenu a')];
-  const hamburguer = window.matchMedia('(max-width: 1100px)');
+  const hamburguer = window.matchMedia('(max-width: 1176px)');
   const comHover = window.matchMedia('(hover: hover) and (pointer: fine)');
   const sync = () => {
     const aberto = hamburguer.matches ||
