@@ -636,3 +636,55 @@ html:has(.anchor-bar) { scroll-padding-top: calc(var(--nav-h) + 72px); }
 /* parênteses e pontuação não se separam da citação (o botão não quebra por dentro) */
 .cita { white-space: nowrap; }
 .prose .nota-ref + p { margin-top: 16px; }
+
+/* ══════════════════════════════════════════════════════════════════
+   PARCEIROS (Quem somos, rodada de 10/12, parte 4)
+   Grade de logos sobre fundo branco. Cada logo tem largura própria
+   (inline) calculada para equilibrar a altura visual: quadrados a 64px,
+   largos mais baixos; nunca distorce (height: auto) nem recorta.
+   O nome abaixo é só visual (aria-hidden): o leitor de tela lê o alt.
+══════════════════════════════════════════════════════════════════ */
+.parceiros {
+  list-style: none;
+  margin: 16px 0 0 !important;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.prose .parceiros > li { margin: 0; }
+
+.parceiro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  background: var(--branco);
+  border: 1px solid var(--areia-borda);
+  border-radius: var(--radius);
+  padding: 20px 14px 16px;
+  text-align: center;
+}
+
+.parceiro-logo {
+  height: 64px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parceiro-logo img { max-width: 100%; height: auto; }
+
+.parceiro-nome {
+  font-family: var(--f-body);
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--texto-corrido);
+  text-wrap: balance;
+}
+
+@media (max-width: 720px) {
+  .parceiros { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .parceiro { padding: 16px 10px 14px; }
+}
