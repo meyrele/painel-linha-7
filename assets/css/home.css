@@ -572,9 +572,23 @@
 /* ══════════════════════════════════════
    RESPONSIVO
 ══════════════════════════════════════ */
+/* Abaixo de 1177px (menu hambúrguer): texto sobre fundo liso, sem imagem atrás;
+   a ilustração (recorte do grupo de pessoas) vira faixa de largura inteira depois
+   dos links e antes dos indicadores, ancorada no canto inferior direito. */
 @media (max-width: 1176px) {
-  .hero { min-height: 0; padding: 72px var(--pad-x); }
-  .hero-ilustracao { display: none; }
+  .hero { display: block; min-height: 0; padding: 72px var(--pad-x) 0; }
+  .hero-ilustracao img {
+    position: static;
+    display: block;
+    width: calc(100% + 2 * var(--pad-x));
+    max-width: none;
+    height: clamp(240px, 41vw, 420px);
+    margin: 48px calc(-1 * var(--pad-x)) 0;
+    object-fit: cover;
+    object-position: right bottom;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
 }
 
 @media (max-width: 1024px) {
