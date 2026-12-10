@@ -59,43 +59,52 @@
 <!-- ══ HERO ════════════════════════════════════════════════════════════ -->
 <section class="hero">
 
-  <!-- aquarela fornecida pela equipe (original fora do git) -->
-  <img class="hero-aquarela" src="assets/img/aquarela-hero.webp" alt="" aria-hidden="true" width="1800" height="1200">
-
   <div class="hero-content">
+    <h1 class="hero-title seq"><span class="titulo-n1">Universidades em rede</span> <span class="titulo-n2">pela Economia Solidária Feminista Ecológica</span></h1>
 
-    <div class="hero-left">
-      <h1 class="hero-title seq"><span class="titulo-n1">Universidades em rede</span> <span class="titulo-n2">pela Economia Solidária Feminista Ecológica</span></h1>
-
-      <p class="hero-subtitle seq"><span class="cor-mapa">Mapa</span><span class="cor-sep">,</span> <span class="cor-memoria">memória</span> <span class="cor-sep">e</span> <span class="cor-movimentos">movimentos</span></p>
-
-      <div class="hero-stats seq">
-        <div class="hero-stat">
-          <div class="hero-stat-num"><span data-count="134">134</span></div>
-          <p class="hero-stat-label">Iniciativas mapeadas em universidades</p>
-        </div>
-        <div class="hero-stat">
-          <div class="hero-stat-num"><span data-count="30">30</span>+</div>
-          <p class="hero-stat-label">Anos de história</p>
-          <p class="hero-stat-extra">da redemocratização à construção de agenda de futuros</p>
-        </div>
-        <div class="hero-stat">
-          <div class="hero-stat-num"><span data-count="3">3</span></div>
-          <p class="hero-stat-label">Estudos temáticos em parceria com movimentos sociais</p>
-        </div>
-      </div>
-    </div>
+    <p class="hero-subtitle seq"><span class="cor-mapa">Mapa</span><span class="cor-sep">,</span> <span class="cor-memoria">memória</span> <span class="cor-sep">e</span> <span class="cor-movimentos">movimentos</span></p>
 
     <aside class="hero-sobre" aria-labelledby="hero-sobre-label">
       <p class="hero-sobre-label" id="hero-sobre-label">O painel</p>
       <p class="hero-sobre-text">Plataforma digital dedicada a dar visibilidade a iniciativas de economia solidária feminista ecológica nas universidades brasileiras, fortalecendo a articulação da ciência com a sociedade, por meio de práticas de cooperação, autogestão, solidariedade, cuidado, agroecologia, tecnologias sociais e ecológicas. Desenvolvida pelo Centro SoU_Ciência da Unifesp, a plataforma traz um <strong>Mapa interativo</strong> com mais de 130 iniciativas em todas as regiões do Brasil, uma <strong>Linha do tempo</strong> que abrange mais de três décadas de história, <strong>Estudos temáticos</strong> sobre trabalho reprodutivo e cuidado, soberania e segurança alimentar e direito à moradia e ao território, além de <strong>Glossário</strong> e <strong>Biblioteca Básica</strong>. Construída de forma colaborativa, aberta à participação e à atualização, a pesquisa visa contribuir com a memória, a divulgação, a qualificação de políticas públicas e a construção coletiva de <strong>Agenda de futuros</strong> para um Brasil solidário, democrático e soberano.</p>
-      <ul class="rows">
+      <ul class="rows hero-links">
         <li style="--i:0"><a class="row row--compact" href="pages/o-projeto.html#quem-somos"><span class="row-title">Quem somos</span><span class="row-arr" aria-hidden="true">→</span></a></li>
         <li style="--i:1"><a class="row row--compact" href="pages/o-projeto.html#metodologia"><span class="row-title">Metodologia</span><span class="row-arr" aria-hidden="true">→</span></a></li>
       </ul>
     </aside>
 
+    <div class="hero-stats seq">
+      <div class="hero-stat">
+        <div class="hero-stat-num"><span data-count="134">134</span></div>
+        <p class="hero-stat-label">Iniciativas mapeadas em universidades</p>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num"><span data-count="30">30</span>+</div>
+        <p class="hero-stat-label">Anos de história</p>
+        <p class="hero-stat-extra">da redemocratização à construção de agenda de futuros</p>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num"><span data-count="3">3</span></div>
+        <p class="hero-stat-label">Estudos temáticos em parceria com movimentos sociais</p>
+      </div>
+    </div>
   </div>
+
+  <!-- ilustração da equipe (versão provisória; original fora do git, em content/).
+       A partir de 1177px: a cena inteira, ao fundo do hero, ancorada embaixo à direita.
+       Abaixo: recorte do grupo de pessoas, em faixa depois dos links. -->
+  <picture class="hero-ilustracao">
+    <source media="(min-width: 1177px)" type="image/webp" width="1600" height="897"
+      srcset="assets/img/hero-ilustracao-1600.webp 1600w, assets/img/hero-ilustracao-2880.webp 2880w" sizes="100vw">
+    <source media="(min-width: 1177px)" type="image/jpeg" width="1600" height="897"
+      srcset="assets/img/hero-ilustracao-1600.jpg 1600w, assets/img/hero-ilustracao-2880.jpg 2880w" sizes="100vw">
+    <source type="image/webp" width="800" height="434"
+      srcset="assets/img/hero-ilustracao-recorte-800.webp 800w, assets/img/hero-ilustracao-recorte-1600.webp 1600w" sizes="100vw">
+    <img src="assets/img/hero-ilustracao-recorte-800.jpg" width="800" height="434"
+      srcset="assets/img/hero-ilustracao-recorte-800.jpg 800w, assets/img/hero-ilustracao-recorte-1600.jpg 1600w" sizes="100vw"
+      alt="Ilustração de um grupo de pessoas trabalhando juntas em uma horta comunitária, com casas em um morro ao fundo."
+      fetchpriority="high" decoding="async">
+  </picture>
 </section>
 
 <!-- ══ MAPA ════════════════════════════════════════════════════════════ -->

@@ -18,6 +18,7 @@
   --branco:       #ffffff;
   --areia:        #f4f0e8;
   --areia-borda:  #e2dbd0;
+  --papel-hero:   #f3f2ed;   /* papel da ilustração do hero (borda esquerda do original) */
   --carvao:       #1e1a14;
   --cinza:        #5c5650;
   --cinza-claro:  #9a9490;   /* só para elementos que não são texto */
@@ -45,7 +46,7 @@
   --texto-magenta:     #c4245a;  /* 5,60 · 4,93 */
   --texto-cinza-claro: #6e6a67;  /* 5,36 · 4,71 */
   /* textos corridos da home (apresentação, chamadas, estudos, recursos):
-     ≥ 7:1 também sobre a aquarela do hero (medido em 10/12/2026) */
+     ≥ 7:1 também sobre o papel da ilustração do hero */
   --texto-corrido:     #3d3832;  /* 11,6 branco · 10,2 areia */
 
   /* Cores de produto: subtítulo do hero ("Mapa, memória e movimentos") e itens
