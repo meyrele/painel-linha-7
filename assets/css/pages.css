@@ -489,6 +489,9 @@ html:has(.anchor-bar) { scroll-padding-top: calc(var(--nav-h) + 72px); }
   .anchor-bar { padding: 12px var(--pad-x); }
   .perguntas { grid-template-columns: 1fr; }
   .projeto-bloco + .projeto-bloco { margin-top: 56px; padding-top: 56px; }
+  /* em 320px os botões ("Cadastre ou atualize sua iniciativa") passavam da tela:
+     no celular o texto quebra dentro do botão em vez de empurrar a página */
+  .bloco-acoes a { white-space: normal; max-width: 100%; text-align: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
