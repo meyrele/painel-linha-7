@@ -44,6 +44,9 @@
   --texto-ocre:        #9c5d1a;  /* 5,26 · 4,63 */
   --texto-magenta:     #c4245a;  /* 5,60 · 4,93 */
   --texto-cinza-claro: #6e6a67;  /* 5,36 · 4,71 */
+  /* textos corridos da home (apresentação, chamadas, estudos, recursos):
+     ≥ 7:1 também sobre a aquarela do hero (medido em 10/12/2026) */
+  --texto-corrido:     #3d3832;  /* 11,6 branco · 10,2 areia */
 
   /* Cores de produto: subtítulo do hero ("Mapa, memória e movimentos") e itens
      correspondentes do menu. Tons de texto (contraste ≥ 4,5:1 em branco e areia). */

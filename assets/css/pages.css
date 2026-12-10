@@ -49,6 +49,16 @@
   margin-bottom: 20px;
 }
 
+/* O projeto: H1 em dois níveis, como na home. Nível 1 numa linha (a frase mede
+   ~9,94 vezes o corpo), até 60px; nível 2 a 46% do nível 1. */
+.page-title:has(.titulo-n1) { font-size: clamp(32px, calc((100vw - 40px) * .099), 60px); }
+.page-title .titulo-n1 { line-height: 1.05; letter-spacing: -.015em; }
+.page-title .titulo-n2 {
+  font-size: max(17px, .46em);
+  line-height: 1.2;
+  margin-top: .3em;
+}
+
 .page-meta { margin-bottom: 20px; }
 
 .page-lead {
@@ -479,6 +489,9 @@ html:has(.anchor-bar) { scroll-padding-top: calc(var(--nav-h) + 72px); }
   .anchor-bar { padding: 12px var(--pad-x); }
   .perguntas { grid-template-columns: 1fr; }
   .projeto-bloco + .projeto-bloco { margin-top: 56px; padding-top: 56px; }
+  /* em 320px os botões ("Cadastre ou atualize sua iniciativa") passavam da tela:
+     no celular o texto quebra dentro do botão em vez de empurrar a página */
+  .bloco-acoes a { white-space: normal; max-width: 100%; text-align: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {

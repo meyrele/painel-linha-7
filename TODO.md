@@ -19,14 +19,14 @@
 
 ## Aguardando a equipe (rodada de 15/10)
 
-- [ ] Ícones de redes sociais no rodapé (Instagram, Facebook, LinkedIn, YouTube): faltam as URLs.
-- [ ] Rodapé, coluna Atualização: "Exclua sua iniciativa" e "Contato" aguardam decisão (destino e formulário).
+- [x] Ícones de redes sociais no rodapé: feitos em 10/12 com Instagram, Facebook, X e YouTube (a lista antiga previa LinkedIn no lugar do X).
+- [ ] Rodapé: "Exclua sua iniciativa" e "Contato" aguardam decisão da equipe (destino e formulário).
 - [ ] Links do artigo SciELO ("onda pró-ciência") e do "artigo de 2023" citados na Apresentação e na Metodologia.
 - [ ] Ícones dos quatro tipos de iniciativa (incubadoras, núcleos, projetos contínuos, coletivos) no bloco O Mapa.
 - [ ] Logos dos parceiros (UAES, Instituto Paul Singer) em Quem somos.
 - [ ] Vídeo-animações dos três estudos: trocar o texto de cada `.video-slot` na home por um `<iframe>` do YouTube.
-- [ ] Título e botão da seção Estudos temáticos na home (o docx propõe "Três eixos temáticos de estudo sobre a luta por direitos nos territórios" e botões "Ler estudo completo"; mantidos os atuais nesta rodada).
-- [ ] Textos de chamada das seções Mapa, Linha do tempo e Estudos ("Alterar o texto abaixo" no docx, sem texto novo).
+- [x] Título e botões da seção Estudos temáticos na home: aplicados em 10/12.
+- [x] Textos de chamada das seções Mapa, Linha do tempo e Estudos: aplicados em 10/12.
 - [ ] Destino de Glossário, Biblioteca e Agenda de futuros: o docx os coloca como botões da página "O projeto"; nesta rodada seguem como páginas próprias.
 - [x] Feitas no site (15/10) — avisar a equipe para corrigir também no documento-guia/docx de ajustes: "a ”onda pró-ciência”" → "a “onda pró-ciência”" (aspa de abertura, bloco Apresentação) e "é um ferramenta interativa" → "é uma ferramenta interativa" (bloco O Mapa).
 
@@ -45,11 +45,18 @@
 
 ## Mapa e linha do tempo (repositórios próprios)
 
-- [ ] Títulos dos produtos aprovados em 29/10, a aplicar DENTRO dos sites do mapa e da linha do tempo (repositórios próprios), não na home: 'Economia Solidária Feminista Ecológica – mapa de iniciativas nas Universidades' e 'Economia Solidária Feminista Ecológica – linha do tempo nas Universidades, 1993–2025'.
+- [ ] Títulos oficiais dos produtos (atualizados em 10/12), a aplicar DENTRO dos sites do mapa e da linha do tempo (repositórios próprios), não na home: 'Economia Solidária Feminista Ecológica — Mapa de iniciativas nas Instituições de Ensino Superior' e 'Economia Solidária Feminista Ecológica — Linha do tempo nas Instituições de Ensino Superior (1993-2025)'.
 
 ## Manutenção
 
-- [ ] Números da home (134 iniciativas, 30+ anos, 3 estudos) são fixos no HTML; atualizar quando o mapa mudar.
+- [ ] Indicador "134" e título da seção Mapa ("134 iniciativas em universidades de todas as regiões do país"): tornar automáticos quando o mapa expuser a contagem de iniciativas. Até lá, fixos no HTML; atualizar à mão quando o mapa mudar.
+
+## Design (decisões mantidas por ora)
+
+- [ ] Nome do painel na navbar ocupa três linhas no celular (390px; barra de 64px, nome a 11,5px ao lado do logo de 32px): decisão de design mantida por ora; para duas linhas seria preciso reduzir o logo.
+- [ ] Hero: ilustração de cena coletiva em produção; pode substituir a aquarela atual (`assets/img/aquarela-hero.webp`). Ao trocar, medir de novo o contraste do texto de apresentação (≥ 7:1).
+- [ ] Hierarquia do hero: o subtítulo "Mapa, memória e movimentos" (Playfair itálico, até 40px) ficou maior que o nível 2 do título (até ~31px), porque a rodada de 10/12 pediu o subtítulo "como está". Avaliar com a equipe se o subtítulo deve diminuir.
+- [ ] Hero em 1280×720: os links "Quem somos" e "Metodologia" ficam abaixo da dobra (terminam em 735 e 788px). Em 1366×768 e 1440×900 tudo cabe.
 
 ## Documento-guia
 
