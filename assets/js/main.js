@@ -104,13 +104,13 @@ if (reveals.length) {
   reveals.forEach(el => revealObs.observe(el));
 }
 
-/* ── Contadores do hero (D3) ────────────────────────────────────────
+/* ── Contadores da faixa de indicadores (D3) ────────────────────────────────────────
    Sobem de 0 ao valor em 900 ms na primeira entrada na viewport.
    O HTML já traz o valor final: sem JS ou com reduced-motion, fica como está. */
 const counters = document.querySelectorAll('[data-count]');
 if (counters.length && !reduceMotion) {
   const DURACAO = 900;
-  const ATRASO = 160;  // mesmo atraso da entrada dos indicadores no hero (home.css)
+  const ATRASO = 160;  // pequena pausa depois de a faixa entrar na viewport
   const easeOut = t => 1 - Math.pow(1 - t, 3);
   const run = async el => {
     const alvo = Number(el.dataset.count);
