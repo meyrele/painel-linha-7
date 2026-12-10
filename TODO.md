@@ -23,9 +23,12 @@
 - [x] Ícones de redes sociais no rodapé: feitos em 10/12 com Instagram, Facebook, X e YouTube (a lista antiga previa LinkedIn no lugar do X).
 - [ ] Rodapé: "Exclua sua iniciativa" e "Contato" aguardam decisão da equipe (destino e formulário).
 - [x] Links do "artigo de 2023" (Metodologia) e de "pesquisas" (Apresentação): aplicados em 10/12 (b). O trecho da "onda pró-ciência" saiu da Apresentação no texto novo.
-- [ ] Ícones dos quatro tipos de iniciativa (incubadoras, núcleos, projetos contínuos, coletivos) no bloco O Mapa.
+- [ ] Ícones dos quatro tipos de iniciativa (incubadoras, núcleos, projetos contínuos, coletivos) no bloco O Mapa. Atenção: a lista desses tipos saiu do bloco em 10/12 (b), por não constar no arquivo de textos; confirmar com a equipe se o pedido ainda vale.
 - [x] Logos dos parceiros em Quem somos: os 12 publicados em 10/12 (b), todos com resolução suficiente.
-- [ ] Logos a rever com a equipe (publicados, mas com ressalvas): MST (arquivo com fundo vermelho retangular; o emblema fica pequeno), MST Leste 1 (o texto da base está cortado no próprio arquivo), PROCOAS/AUGM (é o logo geral da AUGM, não o do comitê), UAES (traço claro, pouco contraste). Pedir arquivos vetoriais ou em melhor recorte.
+- [ ] Parceiros — MST Leste 1: exibido só pelo nome, em texto, desde 10/12 (c), até chegar arquivo de logo íntegro (o anterior tinha o texto da base cortado e saiu do repositório).
+- [ ] Parceiros — PROCOAS/AUGM: usa o logo geral da AUGM, aguardando o logo próprio do comitê.
+- [ ] Parceiros — UAES: logo pálido (traço claro, pouco contraste), a rever.
+- [ ] Parceiros — MST: arquivo com fundo vermelho retangular; o emblema fica pequeno. Pedir arquivo vetorial ou em melhor recorte.
 - [ ] Videoanimações dos três estudos: trocar o texto de cada `.video-slot` na home ("Videoanimação em breve") por um `<iframe>` do YouTube.
 - [x] Título e botões da seção Estudos temáticos na home: aplicados em 10/12.
 - [x] Textos de chamada das seções Mapa, Linha do tempo e Estudos: aplicados em 10/12.
@@ -34,6 +37,7 @@
 
 ## Pendências da lista Quem somos (omitidas até completar)
 
+- [ ] Confirmar com a equipe a saída de André de Oliveira Sena Melo e de Karinne Marieta Carvalho (não constam no arquivo de textos da rodada 2 e saíram da lista em 10/12, b).
 - [x] Lista refeita em 10/12 (b) a partir de `content/textos-rodada-2.md`: Marina com descrição; Emilene e Juliana na Equipe técnica e de dados; Tamires na Equipe de comunicação; "Mariana" não consta no arquivo; os 12 parceiros com logo.
 
 ## Pendências do bloco Metodologia
@@ -58,7 +62,7 @@
 - [ ] Hero: ilustração de cena coletiva em produção; pode substituir a aquarela atual (`assets/img/aquarela-hero.webp`). Ao trocar, medir de novo o contraste do texto de apresentação (≥ 7:1).
 - [x] Hierarquia do hero: o subtítulo "Mapa, memória e movimentos" (até 40px) maior que o nível 2 do título (até ~31px). Decidido e encerrado em 10/12: mantida como está.
 - [x] Hero em 1280×720: os links "Quem somos" e "Metodologia" abaixo da dobra. Decidido e encerrado em 10/12: aceito.
-- [ ] Hero em 1366 e 1280px: o complemento do segundo indicador e a legenda do terceiro ainda ocupam três linhas (em 1440px, desde 10/12, ficam em duas).
+- [ ] Hero entre 1177 e 1399px: a legenda do primeiro e a do terceiro indicador e o complemento do segundo ocupam três linhas (em 1440px ficam em duas). Tentado em 10/12 (c) e mantido: para tudo caber em duas linhas, as colunas precisam de 155 + 202 + 232 = 589px mais os espaços, e a coluna do hero tem 539px em 1177, 598px em 1280 e 647px em 1366. Só cabe a partir de ~1340px (com espaços de ~24px). Abaixo disso, exige mudança de desenho (indicadores ocupando a largura toda do hero, ou outra divisão das colunas) — decisão da equipe.
 
 ## Documento-guia
 
