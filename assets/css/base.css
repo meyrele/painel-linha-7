@@ -460,6 +460,39 @@ a.row:focus-visible .row-title { color: var(--row-cor, var(--texto-ocre)); }
   max-width: 400px;
 }
 
+/* redes sociais: ícones de traço único na cor dos links do rodapé, alvo de 44×44px;
+   a margem negativa alinha o primeiro ícone ao texto acima */
+.footer-social {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 20px 0 0 -12px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius);
+  color: rgba(255,255,255,.7);
+  transition: color .2s ease-out;
+}
+
+.footer-social a:hover { color: var(--branco); }
+.footer-social a:focus-visible { color: var(--branco); outline: 2px solid var(--branco); outline-offset: 0; }
+
+.footer-social svg {
+  width: 20px; height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .footer-label {
   font-family: var(--f-ui);
   font-size: var(--fs-eyebrow);
@@ -599,7 +632,7 @@ a.row:focus-visible .row-title { color: var(--row-cor, var(--texto-ocre)); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .row-arr, .row-title, .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after,
-  .nav-caret, .nav-submenu { transition: none; }
+  .nav-caret, .nav-submenu, .footer-social a { transition: none; }
   .nav-submenu { transform: none; }
   .btn-primary:active, .btn-outline:active { transform: none; }
 }
