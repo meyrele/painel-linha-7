@@ -688,3 +688,9 @@ html:has(.anchor-bar) { scroll-padding-top: calc(var(--nav-h) + 72px); }
   .parceiros { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .parceiro { padding: 16px 10px 14px; }
 }
+
+/* Glossário, Biblioteca, Agenda: abertura no cabeçalho (introdução em
+   destaque + texto corrido) e complemento regular no título do curso */
+.texto-leitura .page-lead + .page-lead { margin-top: 0; }
+.prose h3 .titulo-complemento { font-weight: 400; }
+.texto-leitura .prose h2 + h3 { margin-top: 0; }
