@@ -518,3 +518,39 @@ html:has(.anchor-bar) { scroll-padding-top: calc(var(--nav-h) + 72px); }
   .estrategia summary::after { transition: none; }
   .estrategia[open] .estrategia-corpo { animation: none; }
 }
+
+/* ══════════════════════════════════════════════════════════════════
+   LEGIBILIDADE (rodada de 10/12, parte 2) — O projeto, Glossário,
+   Biblioteca e Agenda de futuros (<main class="texto-leitura">).
+   Texto corrido na cor da home (--texto-corrido: 11,6:1 no branco,
+   10,2:1 na areia) e 2px maior. Coluna de 660px: 60 a 80 caracteres
+   por linha a 17px (a 15px, 800px davam ~98).
+══════════════════════════════════════════════════════════════════ */
+.texto-leitura .page-body-inner,
+.texto-leitura .page-lead { max-width: 660px; }
+
+.texto-leitura .page-lead { font-size: 18px; color: var(--texto-corrido); }
+
+.texto-leitura .prose p,
+.texto-leitura .prose li {
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--texto-corrido);
+}
+
+/* parágrafo introdutório em destaque (Quem somos, Metodologia, O Mapa,
+   Linha do Tempo, Estudos Temáticos; primeiro parágrafo do Glossário e da
+   Agenda de futuros): corpo maior e cor do texto principal, sem caixa nem
+   fundo nem negrito */
+.texto-leitura .bloco-intro,
+.texto-leitura .prose .bloco-intro {
+  font-size: 20px !important;
+  line-height: 1.6 !important;
+  font-weight: 300;
+  color: var(--carvao) !important;
+  margin-bottom: 28px;
+}
+
+.texto-leitura .people .role { font-size: 14px; color: var(--texto-corrido); }
+.texto-leitura .prose .perguntas li { font-size: 16px; color: var(--texto-corrido); }
+.texto-leitura .prose .nota-conceito p { font-size: 16px; color: var(--texto-corrido); }
