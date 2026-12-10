@@ -38,8 +38,12 @@ img, svg, iframe { display:block; max-width:100%; }
 h1, h2, h3,
 .hero-subtitle, .page-subtitle, .row-title,
 .lesson-title, .estrategia summary { text-wrap: balance; }
-p, li, .sec-desc, .hero-desc { text-wrap: pretty; }
+p, li, .sec-desc { text-wrap: pretty; }
 a { color: inherit; }
+
+/* título em dois níveis (H1 da home e de O projeto): cada nível em bloco próprio;
+   o espaço entre os dois <span> mantém a leitura contínua da frase */
+.titulo-n1, .titulo-n2 { display: block; }
 :focus-visible { outline: 2px solid var(--texto-azul); outline-offset: 3px; }
 
 /* ══════════════════════════════════════

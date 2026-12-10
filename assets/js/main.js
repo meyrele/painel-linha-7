@@ -110,7 +110,7 @@ if (reveals.length) {
 const counters = document.querySelectorAll('[data-count]');
 if (counters.length && !reduceMotion) {
   const DURACAO = 900;
-  const ATRASO = 240;  // mesmo atraso da entrada dos indicadores no hero (home.css)
+  const ATRASO = 160;  // mesmo atraso da entrada dos indicadores no hero (home.css)
   const easeOut = t => 1 - Math.pow(1 - t, 3);
   const run = async el => {
     const alvo = Number(el.dataset.count);
