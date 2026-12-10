@@ -684,6 +684,9 @@ html:has(.anchor-bar) { scroll-padding-top: calc(var(--nav-h) + 72px); }
   text-wrap: balance;
 }
 
+/* Parceiro sem logo íntegro: só o nome, centralizado na célula */
+.parceiro--texto { justify-content: center; }
+
 @media (max-width: 720px) {
   .parceiros { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .parceiro { padding: 16px 10px 14px; }
